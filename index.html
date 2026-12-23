@@ -317,12 +317,30 @@
   </div>
 </section>
 
+<section class="band" id="printlab">
+  <div class="wrap">
+    <span class="eyebrow">Print lab</span>
+    <h2>Watch a lattice print, layer by layer</h2>
+    <p class="lead">Drag the slider to move through the build, or change the speed. I made this animation in code for the site.</p>
+    <div class="vplayer reveal">
+      <video id="pv" src="media/lattice-print.mp4" poster="media/lattice-print.jpg" muted loop playsinline preload="metadata" aria-label="Animation of a BCC lattice printed layer by layer"></video>
+      <div class="vctl">
+        <button id="pvPlay" type="button" aria-label="Play or pause">&#9654;</button>
+        <input type="range" id="pvSeek" min="0" max="1000" value="0" step="1" aria-label="Move through the print">
+        <span id="pvLayer">LAYER 000/200</span>
+        <span class="spd"><button type="button" data-s="0.5">0.5x</button><button type="button" data-s="1" class="on">1x</button><button type="button" data-s="2">2x</button></span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band alt" id="gallery">
   <div class="wrap">
     <span class="eyebrow">Gallery</span>
     <h2>Talks, awards and the lab</h2>
     <div class="filters" id="gfilters">
       <button class="chip on" data-g="all">All</button>
+      <button class="chip" data-g="print">3D printing</button>
       <button class="chip" data-g="award">Awards</button>
       <button class="chip" data-g="imece">IMECE 2026</button>
       <button class="chip" data-g="conf">Earlier conferences</button>
@@ -331,6 +349,10 @@
       <button class="chip" data-g="sport">Sports</button>
     </div>
     <div class="gal" id="gal">
+<figure data-g="print"><img loading="lazy" src="img/thumb/fx1.jpg" data-full="img/full/fx1.jpg" alt="Lattice mid-print: a BCC unit-cell lattice with its top layer still hot (illustration made for this site)"><figcaption>Lattice mid-print: a BCC unit-cell lattice with its top layer still hot</figcaption></figure>
+<figure data-g="print"><img loading="lazy" src="img/thumb/fx2.jpg" data-full="img/full/fx2.jpg" alt="A nozzle laying a 0.4 mm bead on the tenth layer (illustration made for this site)"><figcaption>A nozzle laying a 0.4 mm bead on the tenth layer</figcaption></figure>
+<figure data-g="print"><img loading="lazy" src="img/thumb/fx3.jpg" data-full="img/full/fx3.jpg" alt="Toolpath view: gyroid infill, 62% printed (illustration made for this site)"><figcaption>Toolpath view: gyroid infill, 62% printed</figcaption></figure>
+<figure data-g="print"><img loading="lazy" src="img/thumb/fx4.jpg" data-full="img/full/fx4.jpg" alt="Induction coil heating the nozzle for semi-solid Al 4043 extrusion (illustration made for this site)"><figcaption>Induction coil heating the nozzle for semi-solid Al 4043 extrusion</figcaption></figure>
 <figure data-g="award"><img loading="lazy" src="img/thumb/o11.jpg" data-full="img/full/o11.jpg" alt="Best Innovation Award at the 20th Foundation Day, PDPM IIITDM Jabalpur, February 2025"><figcaption>Best Innovation Award at the 20th Foundation Day, PDPM IIITDM Jabalpur, February 2025</figcaption></figure>
 <figure data-g="award"><img loading="lazy" src="img/thumb/o13.jpg" data-full="img/full/o13.jpg" alt="With the Best Innovation Award, 2025"><figcaption>With the Best Innovation Award, 2025</figcaption></figure>
 <figure data-g="award"><img loading="lazy" src="img/thumb/o12.jpg" data-full="img/full/o12.jpg" alt="Best Innovation Award, 2025"><figcaption>Best Innovation Award, 2025</figcaption></figure>
@@ -338,7 +360,6 @@
 <figure data-g="award"><img loading="lazy" src="img/thumb/o07.jpg" data-full="img/full/o07.jpg" alt="Best Paper Award, 22nd ISME Conference, DTU Delhi, July 2024"><figcaption>Best Paper Award, 22nd ISME Conference, DTU Delhi, July 2024</figcaption></figure>
 <figure data-g="imece"><img loading="lazy" src="img/thumb/p1704.jpg" data-full="img/full/p1704.jpg" alt="Presenting paper IMECE-India2026-188325, ASME IMECE-India 2026, Chennai"><figcaption>Presenting paper IMECE-India2026-188325, ASME IMECE-India 2026, Chennai</figcaption></figure>
 <figure data-g="imece"><img loading="lazy" src="img/thumb/p1712.jpg" data-full="img/full/p1712.jpg" alt="At the podium, IMECE-India 2026"><figcaption>At the podium, IMECE-India 2026</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1698.jpg" data-full="img/full/p1698.jpg" alt="Talk slide on process modelling of thermal fields"><figcaption>Talk slide on process modelling of thermal fields</figcaption></figure>
 <figure data-g="imece"><img loading="lazy" src="img/thumb/p1716.jpg" data-full="img/full/p1716.jpg" alt="At the additive manufacturing and 3D printing session"><figcaption>At the additive manufacturing and 3D printing session</figcaption></figure>
 <figure data-g="imece"><img loading="lazy" src="img/thumb/p1590.jpg" data-full="img/full/p1590.jpg" alt="Chennai Trade Centre"><figcaption>Chennai Trade Centre</figcaption></figure>
 <figure data-g="imece"><img loading="lazy" src="img/thumb/p1587.jpg" data-full="img/full/p1587.jpg" alt="Delegate wall, IMECE-India 2026"><figcaption>Delegate wall, IMECE-India 2026</figcaption></figure>
@@ -418,5 +439,6 @@
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
 <script type="module" src="js/printer.js"></script>
+<script src="js/video.js"></script>
 </body>
 </html>

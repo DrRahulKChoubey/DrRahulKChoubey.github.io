@@ -121,3 +121,14 @@ html.reveal-on .reveal.in{animation:printin .9s steps(18,end) backwards}
   .hero h1.print{animation:none}
   #trail{display:none}
 }
+
+/* print lab video */
+.vplayer{position:relative;max-width:1000px;margin:24px auto 0;border:1px solid rgba(63,230,255,.35);border-radius:14px;overflow:hidden;background:#02050a;box-shadow:0 0 40px rgba(63,230,255,.08)}
+.vplayer video{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:pointer;background:#02050a}
+.vctl{display:flex;align-items:center;gap:12px;padding:10px 14px;background:rgba(4,10,18,.92);border-top:1px solid rgba(63,230,255,.25);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;color:var(--acc2,#3fe6ff);flex-wrap:wrap}
+.vctl button{font:inherit;color:inherit;background:transparent;border:1px solid rgba(63,230,255,.45);border-radius:6px;padding:4px 10px;cursor:pointer;min-width:38px}
+.vctl button:hover,.vctl .spd button.on{background:rgba(255,122,47,.18);border-color:var(--acc,#ff7a2f);color:var(--acc,#ff7a2f)}
+.vctl input[type=range]{flex:1;min-width:140px;accent-color:var(--acc,#ff7a2f)}
+.vctl #pvLayer{min-width:150px;letter-spacing:.06em}
+.vctl .spd{display:flex;gap:6px}
+@media (max-width:560px){.vctl #pvLayer{order:3;min-width:0}.vctl input[type=range]{order:2;flex-basis:100%}}
