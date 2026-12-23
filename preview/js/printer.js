@@ -140,7 +140,7 @@ function start(box) {
     if (now - last < 15) return; last = now;
     let el = now - t0;
     if (el > PRINT + HOLD) { shapeIdx = (shapeIdx + 1) % names.length; build(names[shapeIdx]); t0 = now; el = 0; }
-    const k = reduce ? 1 : Math.min(1, el / PRINT);
+    const k = reduce ? 1 : Math.max(0, Math.min(1, el / PRINT));
     const h = k * (H + 0.02);
     clip.constant = h;
     layerGlow.position.y = Math.min(h, H);
@@ -195,8 +195,8 @@ function start2D(box) {
     let el = now - t0;
     if (el > PRINT + HOLD) { pick((idx + 1) % NAMES.length); el = 0; }
     if (!drag && !reduce) ang += 0.0035;
-    const k = reduce ? 1 : Math.min(1, el / PRINT), h = k * (H + 0.01);
-    const s = Math.min(W, Hh) / 6.4, cx = W / 2, cy = Hh * 0.8;
+    const k = reduce ? 1 : Math.max(0, Math.min(1, el / PRINT)), h = k * (H + 0.01);
+    const s = Math.min(W, Hh) / 7, cx = W / 2, cy = Hh * 0.78;
     ctx.clearRect(0, 0, W, Hh);
     // build plate grid
     ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(63,230,255,.22)';

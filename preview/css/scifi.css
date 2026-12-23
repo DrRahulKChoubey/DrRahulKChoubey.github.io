@@ -99,11 +99,11 @@ html:not(.has3d) .forge{display:none}
 #toTop{border-radius:6px;box-shadow:0 0 18px rgba(255,122,47,.55)}
 tbody tr:hover{background:color-mix(in srgb,var(--acc2) 6%,transparent)}
 
-/* sections print in, layer by layer from the bed up */
-.reveal{opacity:1;transform:none;clip-path:inset(100% 0 0 0);transition:clip-path 1s steps(18,end)}
-.reveal.in{clip-path:inset(0 0 0 0)}
-.reveal.printed{clip-path:none;transition:none}
-.no-js .reveal{clip-path:none}
+/* sections print in, layer by layer from the bed up (only once fx.js is running) */
+.reveal{opacity:1;transform:none;transition:none}
+html.reveal-on .reveal:not(.in){clip-path:inset(100% 0 0 0)}
+html.reveal-on .reveal.in{animation:printin .9s steps(18,end) backwards}
+@keyframes printin{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 
 /* nozzle cursor trail */
 #trail{position:fixed;inset:0;pointer-events:none;z-index:70}
@@ -117,7 +117,7 @@ tbody tr:hover{background:color-mix(in srgb,var(--acc2) 6%,transparent)}
 #boot .skip{position:absolute;bottom:18px;right:20px;font-size:11px;opacity:.6}
 
 @media (prefers-reduced-motion:reduce){
-  .reveal{clip-path:none!important}
+  html.reveal-on .reveal{clip-path:none!important;animation:none!important}
   .hero h1.print{animation:none}
   #trail{display:none}
 }

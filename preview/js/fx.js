@@ -30,7 +30,20 @@
   }
 
   document.addEventListener('DOMContentLoaded', function(){
-    document.addEventListener('transitionend', function(e){ var t = e.target; if (t.classList && t.classList.contains('reveal') && t.classList.contains('in')) t.classList.add('printed'); });
+    // print-in reveal driven by element position, so clipping never hides content for good
+    if (!reduce && 'getBoundingClientRect' in document.documentElement) {
+      document.documentElement.classList.add('reveal-on');
+      var pending = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      var check = function(){
+        pending = pending.filter(function(el){
+          var r = el.getBoundingClientRect();
+          if (r.top < innerHeight * 0.92 && r.bottom > 0) { el.classList.add('in'); return false; }
+          if (r.bottom <= 0) { el.classList.add('in'); return false; }
+          return true;
+        });
+      };
+      addEventListener('scroll', check, { passive: true }); addEventListener('resize', check); check();
+    }
     // console readout tied to scroll
     var z = document.getElementById('hz'), ly = document.getElementById('hl'), tot = 640;
     function hud(){
