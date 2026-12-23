@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,12 +10,16 @@
 <meta property="og:image" content="img/full/portrait.jpg">
 <link rel="icon" href="img/thumb/portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<script>try{const t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="css/scifi.css">
+<meta name="theme-color" content="#04070c">
+<script>try{const t=localStorage.getItem('theme')||'dark';document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahul Kumar Choubey","honorificPrefix":"Dr.","jobTitle":"Postdoctoral Fellow","affiliation":{"@type":"Organization","name":"Indian Institute of Technology Kharagpur"},"alumniOf":["PDPM IIITDM Jabalpur","NITTTR Bhopal"],"sameAs":["https://scholar.google.com/citations?user=Tg9kmLoAAAAJ","https://orcid.org/0000-0003-2502-399X","https://www.linkedin.com/in/rahulkchoubey/"]}</script>
+<script type="importmap">{"imports":{"three":"./js/vendor/three.module.min.js"}}</script>
 </head>
 <body>
+<script src="js/fx.js"></script>
 <div id="progress"></div>
 
 <nav>
@@ -30,6 +34,7 @@
       <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
     </div>
+    <div class="hud" aria-hidden="true"><span>Z <b id="hz">000.0</b> mm</span><span>LAYER <b id="hl">000</b>/640</span><span>NOZZLE <b>218 C</b></span></div>
     <button class="iconbtn" id="themeBtn" aria-label="Switch light or dark mode">&#9788;</button>
     <button class="iconbtn" id="menuBtn" aria-label="Open menu">&#9776;</button>
   </div>
@@ -40,7 +45,7 @@
   <div class="wrap">
     <div>
       <img class="avatar" src="img/full/portrait.jpg" alt="Rahul Kumar Choubey">
-      <h1>Dr. Rahul Kumar Choubey</h1>
+      <h1 class="print">Dr. Rahul Kumar Choubey</h1>
       <div class="role">Postdoctoral Fellow, Department of Mechanical Engineering<br>Indian Institute of Technology Kharagpur</div>
       <div class="typed" id="typed" aria-live="polite"></div>
       <p>I build 3D printers for metals and functional materials, measure how they behave, and model them with finite elements.</p>
@@ -54,6 +59,12 @@
         <a href="https://www.linkedin.com/in/rahulkchoubey/" title="LinkedIn" target="_blank" rel="noopener">in</a>
         <a href="mailto:rahul@mech.iitkgp.ac.in" title="Email">@</a>
       </div>
+    </div>
+    <div class="forge" id="forge" aria-label="Animated 3D model of a lattice being printed layer by layer. Drag to turn it.">
+      <div class="readout">LATTICE <b data-lat>BCC</b><br>LAYER <b data-layer>000</b>/<span data-total>200</span><br>Z <b data-z>000.0</b> mm<br>NOZZLE <b data-temp>218</b> C</div>
+      <div class="shapes"><button data-s="BCC">BCC</button><button data-s="Octet">Octet</button><button data-s="Cubic">Cubic</button></div>
+      <div class="hint">drag to rotate</div>
+      <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
     </div>
     <figure class="heroimg"><img src="img/full/p1704.jpg" alt="Rahul Kumar Choubey presenting at ASME IMECE-India 2026"><figcaption>Presenting at ASME IMECE-India 2026, Chennai</figcaption></figure>
   </div>
@@ -392,7 +403,7 @@
   </div>
 </section>
 
-<footer><span>&copy; <span id="yr">2026</span> Rahul Kumar Choubey</span><span>Last updated December 2026</span></footer>
+<footer><span>&copy; <span id="yr">2026</span> Rahul Kumar Choubey</span><span><a href="classic/">Classic design</a> &middot; Last updated December 2026</span></footer>
 
 <button id="toTop" aria-label="Back to top">&#8593;</button>
 <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -406,5 +417,6 @@
 
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
+<script type="module" src="js/printer.js"></script>
 </body>
 </html>

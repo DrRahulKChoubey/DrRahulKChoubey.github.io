@@ -1,31 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
+<link rel="canonical" href="https://drrahulkchoubey.github.io/">
 <meta charset="utf-8">
-<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Rahul Kumar Choubey | Additive manufacturing, IIT Kharagpur</title>
 <meta name="description" content="Dr. Rahul Kumar Choubey, Postdoctoral Fellow in Mechanical Engineering at IIT Kharagpur. Research on metal additive manufacturing, induction heating, direct ink writing and finite-element modelling.">
 <meta property="og:title" content="Dr. Rahul Kumar Choubey">
 <meta property="og:description" content="Postdoctoral Fellow, Mechanical Engineering, IIT Kharagpur. Additive manufacturing of metals and functional materials.">
-<meta property="og:image" content="img/full/portrait.jpg">
-<link rel="icon" href="img/thumb/portrait.jpg">
+<meta property="og:image" content="../img/full/portrait.jpg">
+<link rel="icon" href="../img/thumb/portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/scifi.css?v=6">
-<meta name="theme-color" content="#04070c">
-<script>try{const t=localStorage.getItem('theme')||'dark';document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{const t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahul Kumar Choubey","honorificPrefix":"Dr.","jobTitle":"Postdoctoral Fellow","affiliation":{"@type":"Organization","name":"Indian Institute of Technology Kharagpur"},"alumniOf":["PDPM IIITDM Jabalpur","NITTTR Bhopal"],"sameAs":["https://scholar.google.com/citations?user=Tg9kmLoAAAAJ","https://orcid.org/0000-0003-2502-399X","https://www.linkedin.com/in/rahulkchoubey/"]}</script>
-<script type="importmap">{"imports":{"three":"./js/vendor/three.module.min.js"}}</script>
 </head>
 <body>
-<script src="js/fx.js?v=6"></script>
 <div id="progress"></div>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/thumb/portrait.jpg" alt="">R. K. Choubey</a>
+    <a class="brand" href="#top"><img src="../img/thumb/portrait.jpg" alt="">R. K. Choubey</a>
     <div class="links" id="links">
       <a href="#about">About</a>
       <a href="#research">Research</a>
@@ -35,7 +31,6 @@
       <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
     </div>
-    <div class="hud" aria-hidden="true"><span>Z <b id="hz">000.0</b> mm</span><span>LAYER <b id="hl">000</b>/640</span><span>NOZZLE <b>218 C</b></span></div>
     <button class="iconbtn" id="themeBtn" aria-label="Switch light or dark mode">&#9788;</button>
     <button class="iconbtn" id="menuBtn" aria-label="Open menu">&#9776;</button>
   </div>
@@ -45,8 +40,8 @@
   <canvas id="sparks" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
-      <img class="avatar" src="img/full/portrait.jpg" alt="Rahul Kumar Choubey">
-      <h1 class="print">Dr. Rahul Kumar Choubey</h1>
+      <img class="avatar" src="../img/full/portrait.jpg" alt="Rahul Kumar Choubey">
+      <h1>Dr. Rahul Kumar Choubey</h1>
       <div class="role">Postdoctoral Fellow, Department of Mechanical Engineering<br>Indian Institute of Technology Kharagpur</div>
       <div class="typed" id="typed" aria-live="polite"></div>
       <p>I build 3D printers for metals and functional materials, measure how they behave, and model them with finite elements.</p>
@@ -61,13 +56,7 @@
         <a href="mailto:rahul@mech.iitkgp.ac.in" title="Email">@</a>
       </div>
     </div>
-    <div class="forge" id="forge" aria-label="Animated 3D model of a lattice being printed layer by layer. Drag to turn it.">
-      <div class="readout">LATTICE <b data-lat>BCC</b><br>LAYER <b data-layer>000</b>/<span data-total>200</span><br>Z <b data-z>000.0</b> mm<br>NOZZLE <b data-temp>218</b> C</div>
-      <div class="shapes"><button data-s="BCC">BCC</button><button data-s="Octet">Octet</button><button data-s="Cubic">Cubic</button></div>
-      <div class="hint">drag to rotate</div>
-      <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
-    </div>
-    <figure class="heroimg"><img src="img/full/p1704.jpg" alt="Rahul Kumar Choubey presenting at ASME IMECE-India 2026"><figcaption>Presenting at ASME IMECE-India 2026, Chennai</figcaption></figure>
+    <figure class="heroimg"><img src="../img/full/p1704.jpg" alt="Rahul Kumar Choubey presenting at ASME IMECE-India 2026"><figcaption>Presenting at ASME IMECE-India 2026, Chennai</figcaption></figure>
   </div>
 </header>
 
@@ -332,40 +321,40 @@
       <button class="chip" data-g="sport">Sports</button>
     </div>
     <div class="gal" id="gal">
-<figure data-g="award"><img loading="lazy" src="img/thumb/o11.jpg" data-full="img/full/o11.jpg" alt="Best Innovation Award at the 20th Foundation Day, PDPM IIITDM Jabalpur, February 2025"><figcaption>Best Innovation Award at the 20th Foundation Day, PDPM IIITDM Jabalpur, February 2025</figcaption></figure>
-<figure data-g="award"><img loading="lazy" src="img/thumb/o13.jpg" data-full="img/full/o13.jpg" alt="With the Best Innovation Award, 2025"><figcaption>With the Best Innovation Award, 2025</figcaption></figure>
-<figure data-g="award"><img loading="lazy" src="img/thumb/o12.jpg" data-full="img/full/o12.jpg" alt="Best Innovation Award, 2025"><figcaption>Best Innovation Award, 2025</figcaption></figure>
-<figure data-g="award"><img loading="lazy" src="img/thumb/o03.jpg" data-full="img/full/o03.jpg" alt="Best Paper Award, RAMMTE 2022, DTU Delhi"><figcaption>Best Paper Award, RAMMTE 2022, DTU Delhi</figcaption></figure>
-<figure data-g="award"><img loading="lazy" src="img/thumb/o07.jpg" data-full="img/full/o07.jpg" alt="Best Paper Award, 22nd ISME Conference, DTU Delhi, July 2024"><figcaption>Best Paper Award, 22nd ISME Conference, DTU Delhi, July 2024</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1704.jpg" data-full="img/full/p1704.jpg" alt="Presenting paper IMECE-India2026-188325, ASME IMECE-India 2026, Chennai"><figcaption>Presenting paper IMECE-India2026-188325, ASME IMECE-India 2026, Chennai</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1712.jpg" data-full="img/full/p1712.jpg" alt="At the podium, IMECE-India 2026"><figcaption>At the podium, IMECE-India 2026</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1698.jpg" data-full="img/full/p1698.jpg" alt="Talk slide on process modelling of thermal fields"><figcaption>Talk slide on process modelling of thermal fields</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1716.jpg" data-full="img/full/p1716.jpg" alt="At the additive manufacturing and 3D printing session"><figcaption>At the additive manufacturing and 3D printing session</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1590.jpg" data-full="img/full/p1590.jpg" alt="Chennai Trade Centre"><figcaption>Chennai Trade Centre</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1587.jpg" data-full="img/full/p1587.jpg" alt="Delegate wall, IMECE-India 2026"><figcaption>Delegate wall, IMECE-India 2026</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1696.jpg" data-full="img/full/p1696.jpg" alt="With a fellow delegate"><figcaption>With a fellow delegate</figcaption></figure>
-<figure data-g="imece"><img loading="lazy" src="img/thumb/p1582.jpg" data-full="img/full/p1582.jpg" alt="Venue entrance, IMECE-India 2026"><figcaption>Venue entrance, IMECE-India 2026</figcaption></figure>
-<figure data-g="conf"><img loading="lazy" src="img/thumb/o04.jpg" data-full="img/full/o04.jpg" alt="ICSET 2023, Industrial University of Ho Chi Minh City, November 2023"><figcaption>ICSET 2023, Industrial University of Ho Chi Minh City, November 2023</figcaption></figure>
-<figure data-g="conf"><img loading="lazy" src="img/thumb/o05.jpg" data-full="img/full/o05.jpg" alt="ICSET 2023 delegates, Ho Chi Minh City"><figcaption>ICSET 2023 delegates, Ho Chi Minh City</figcaption></figure>
-<figure data-g="conf"><img loading="lazy" src="img/thumb/o08.jpg" data-full="img/full/o08.jpg" alt="22nd ISME Conference delegates, DTU Delhi, July 2024"><figcaption>22nd ISME Conference delegates, DTU Delhi, July 2024</figcaption></figure>
-<figure data-g="conf"><img loading="lazy" src="img/thumb/o01.jpg" data-full="img/full/o01.jpg" alt="Presenting at RAMMTE 2022, DTU Delhi"><figcaption>Presenting at RAMMTE 2022, DTU Delhi</figcaption></figure>
-<figure data-g="conf"><img loading="lazy" src="img/thumb/o02.jpg" data-full="img/full/o02.jpg" alt="Presenting at RAMMTE 2022"><figcaption>Presenting at RAMMTE 2022</figcaption></figure>
-<figure data-g="lab"><img loading="lazy" src="img/thumb/o09.jpg" data-full="img/full/o09.jpg" alt="Showing the induction-heated metal printer to visitors, PDPM IIITDM Jabalpur"><figcaption>Showing the induction-heated metal printer to visitors, PDPM IIITDM Jabalpur</figcaption></figure>
-<figure data-g="lab"><img loading="lazy" src="img/thumb/o10.jpg" data-full="img/full/o10.jpg" alt="Explaining the vacuum chamber setup"><figcaption>Explaining the vacuum chamber setup</figcaption></figure>
-<figure data-g="lab"><img loading="lazy" src="img/thumb/o16.jpg" data-full="img/full/o16.jpg" alt="Discussion with a visiting researcher at the printer"><figcaption>Discussion with a visiting researcher at the printer</figcaption></figure>
-<figure data-g="lab"><img loading="lazy" src="img/thumb/o14.jpg" data-full="img/full/o14.jpg" alt="Indian Army officers visiting the lab"><figcaption>Indian Army officers visiting the lab</figcaption></figure>
-<figure data-g="lab"><img loading="lazy" src="img/thumb/o15.jpg" data-full="img/full/o15.jpg" alt="Indian Army officers visiting the lab"><figcaption>Indian Army officers visiting the lab</figcaption></figure>
-<figure data-g="conv"><img loading="lazy" src="img/thumb/p3312.jpg" data-full="img/full/p3312.jpg" alt="At the Fused Filament Fabrication Lab, PDPM IIITDM Jabalpur"><figcaption>At the Fused Filament Fabrication Lab, PDPM IIITDM Jabalpur</figcaption></figure>
-<figure data-g="conv"><img loading="lazy" src="img/thumb/p3302.jpg" data-full="img/full/p3302.jpg" alt="14th Convocation, PDPM IIITDM Jabalpur, 12 December 2026"><figcaption>14th Convocation, PDPM IIITDM Jabalpur, 12 December 2026</figcaption></figure>
-<figure data-g="conv"><img loading="lazy" src="img/thumb/p3303.jpg" data-full="img/full/p3303.jpg" alt="14th Convocation, 12 December 2026"><figcaption>14th Convocation, 12 December 2026</figcaption></figure>
-<figure data-g="conv"><img loading="lazy" src="img/thumb/p3304.jpg" data-full="img/full/p3304.jpg" alt="14th Convocation, 12 December 2026"><figcaption>14th Convocation, 12 December 2026</figcaption></figure>
-<figure data-g="conv"><img loading="lazy" src="img/thumb/p3310.jpg" data-full="img/full/p3310.jpg" alt="At the convocation hall"><figcaption>At the convocation hall</figcaption></figure>
-<figure data-g="conv"><img loading="lazy" src="img/thumb/p3260.jpg" data-full="img/full/p3260.jpg" alt="Outside the Lecture Hall and Tutorial Complex"><figcaption>Outside the Lecture Hall and Tutorial Complex</figcaption></figure>
-<figure data-g="sport"><img loading="lazy" src="img/thumb/s06.jpg" data-full="img/full/s06.jpg" alt="Receiving a cricket award, PDPM IIITDM Jabalpur"><figcaption>Receiving a cricket award, PDPM IIITDM Jabalpur</figcaption></figure>
-<figure data-g="sport"><img loading="lazy" src="img/thumb/s04.jpg" data-full="img/full/s04.jpg" alt="Cricket award presentation"><figcaption>Cricket award presentation</figcaption></figure>
-<figure data-g="sport"><img loading="lazy" src="img/thumb/s05.jpg" data-full="img/full/s05.jpg" alt="Cricket award presentation"><figcaption>Cricket award presentation</figcaption></figure>
-<figure data-g="sport"><img loading="lazy" src="img/thumb/s03.jpg" data-full="img/full/s03.jpg" alt="With a sports trophy"><figcaption>With a sports trophy</figcaption></figure>
-<figure data-g="sport"><img loading="lazy" src="img/thumb/s01.jpg" data-full="img/full/s01.jpg" alt="With friends after a match"><figcaption>With friends after a match</figcaption></figure>
+<figure data-g="award"><img loading="lazy" src="../img/thumb/o11.jpg" data-full="../img/full/o11.jpg" alt="Best Innovation Award at the 20th Foundation Day, PDPM IIITDM Jabalpur, February 2025"><figcaption>Best Innovation Award at the 20th Foundation Day, PDPM IIITDM Jabalpur, February 2025</figcaption></figure>
+<figure data-g="award"><img loading="lazy" src="../img/thumb/o13.jpg" data-full="../img/full/o13.jpg" alt="With the Best Innovation Award, 2025"><figcaption>With the Best Innovation Award, 2025</figcaption></figure>
+<figure data-g="award"><img loading="lazy" src="../img/thumb/o12.jpg" data-full="../img/full/o12.jpg" alt="Best Innovation Award, 2025"><figcaption>Best Innovation Award, 2025</figcaption></figure>
+<figure data-g="award"><img loading="lazy" src="../img/thumb/o03.jpg" data-full="../img/full/o03.jpg" alt="Best Paper Award, RAMMTE 2022, DTU Delhi"><figcaption>Best Paper Award, RAMMTE 2022, DTU Delhi</figcaption></figure>
+<figure data-g="award"><img loading="lazy" src="../img/thumb/o07.jpg" data-full="../img/full/o07.jpg" alt="Best Paper Award, 22nd ISME Conference, DTU Delhi, July 2024"><figcaption>Best Paper Award, 22nd ISME Conference, DTU Delhi, July 2024</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1704.jpg" data-full="../img/full/p1704.jpg" alt="Presenting paper IMECE-India2026-188325, ASME IMECE-India 2026, Chennai"><figcaption>Presenting paper IMECE-India2026-188325, ASME IMECE-India 2026, Chennai</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1712.jpg" data-full="../img/full/p1712.jpg" alt="At the podium, IMECE-India 2026"><figcaption>At the podium, IMECE-India 2026</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1698.jpg" data-full="../img/full/p1698.jpg" alt="Talk slide on process modelling of thermal fields"><figcaption>Talk slide on process modelling of thermal fields</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1716.jpg" data-full="../img/full/p1716.jpg" alt="At the additive manufacturing and 3D printing session"><figcaption>At the additive manufacturing and 3D printing session</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1590.jpg" data-full="../img/full/p1590.jpg" alt="Chennai Trade Centre"><figcaption>Chennai Trade Centre</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1587.jpg" data-full="../img/full/p1587.jpg" alt="Delegate wall, IMECE-India 2026"><figcaption>Delegate wall, IMECE-India 2026</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1696.jpg" data-full="../img/full/p1696.jpg" alt="With a fellow delegate"><figcaption>With a fellow delegate</figcaption></figure>
+<figure data-g="imece"><img loading="lazy" src="../img/thumb/p1582.jpg" data-full="../img/full/p1582.jpg" alt="Venue entrance, IMECE-India 2026"><figcaption>Venue entrance, IMECE-India 2026</figcaption></figure>
+<figure data-g="conf"><img loading="lazy" src="../img/thumb/o04.jpg" data-full="../img/full/o04.jpg" alt="ICSET 2023, Industrial University of Ho Chi Minh City, November 2023"><figcaption>ICSET 2023, Industrial University of Ho Chi Minh City, November 2023</figcaption></figure>
+<figure data-g="conf"><img loading="lazy" src="../img/thumb/o05.jpg" data-full="../img/full/o05.jpg" alt="ICSET 2023 delegates, Ho Chi Minh City"><figcaption>ICSET 2023 delegates, Ho Chi Minh City</figcaption></figure>
+<figure data-g="conf"><img loading="lazy" src="../img/thumb/o08.jpg" data-full="../img/full/o08.jpg" alt="22nd ISME Conference delegates, DTU Delhi, July 2024"><figcaption>22nd ISME Conference delegates, DTU Delhi, July 2024</figcaption></figure>
+<figure data-g="conf"><img loading="lazy" src="../img/thumb/o01.jpg" data-full="../img/full/o01.jpg" alt="Presenting at RAMMTE 2022, DTU Delhi"><figcaption>Presenting at RAMMTE 2022, DTU Delhi</figcaption></figure>
+<figure data-g="conf"><img loading="lazy" src="../img/thumb/o02.jpg" data-full="../img/full/o02.jpg" alt="Presenting at RAMMTE 2022"><figcaption>Presenting at RAMMTE 2022</figcaption></figure>
+<figure data-g="lab"><img loading="lazy" src="../img/thumb/o09.jpg" data-full="../img/full/o09.jpg" alt="Showing the induction-heated metal printer to visitors, PDPM IIITDM Jabalpur"><figcaption>Showing the induction-heated metal printer to visitors, PDPM IIITDM Jabalpur</figcaption></figure>
+<figure data-g="lab"><img loading="lazy" src="../img/thumb/o10.jpg" data-full="../img/full/o10.jpg" alt="Explaining the vacuum chamber setup"><figcaption>Explaining the vacuum chamber setup</figcaption></figure>
+<figure data-g="lab"><img loading="lazy" src="../img/thumb/o16.jpg" data-full="../img/full/o16.jpg" alt="Discussion with a visiting researcher at the printer"><figcaption>Discussion with a visiting researcher at the printer</figcaption></figure>
+<figure data-g="lab"><img loading="lazy" src="../img/thumb/o14.jpg" data-full="../img/full/o14.jpg" alt="Indian Army officers visiting the lab"><figcaption>Indian Army officers visiting the lab</figcaption></figure>
+<figure data-g="lab"><img loading="lazy" src="../img/thumb/o15.jpg" data-full="../img/full/o15.jpg" alt="Indian Army officers visiting the lab"><figcaption>Indian Army officers visiting the lab</figcaption></figure>
+<figure data-g="conv"><img loading="lazy" src="../img/thumb/p3312.jpg" data-full="../img/full/p3312.jpg" alt="At the Fused Filament Fabrication Lab, PDPM IIITDM Jabalpur"><figcaption>At the Fused Filament Fabrication Lab, PDPM IIITDM Jabalpur</figcaption></figure>
+<figure data-g="conv"><img loading="lazy" src="../img/thumb/p3302.jpg" data-full="../img/full/p3302.jpg" alt="14th Convocation, PDPM IIITDM Jabalpur, 12 December 2026"><figcaption>14th Convocation, PDPM IIITDM Jabalpur, 12 December 2026</figcaption></figure>
+<figure data-g="conv"><img loading="lazy" src="../img/thumb/p3303.jpg" data-full="../img/full/p3303.jpg" alt="14th Convocation, 12 December 2026"><figcaption>14th Convocation, 12 December 2026</figcaption></figure>
+<figure data-g="conv"><img loading="lazy" src="../img/thumb/p3304.jpg" data-full="../img/full/p3304.jpg" alt="14th Convocation, 12 December 2026"><figcaption>14th Convocation, 12 December 2026</figcaption></figure>
+<figure data-g="conv"><img loading="lazy" src="../img/thumb/p3310.jpg" data-full="../img/full/p3310.jpg" alt="At the convocation hall"><figcaption>At the convocation hall</figcaption></figure>
+<figure data-g="conv"><img loading="lazy" src="../img/thumb/p3260.jpg" data-full="../img/full/p3260.jpg" alt="Outside the Lecture Hall and Tutorial Complex"><figcaption>Outside the Lecture Hall and Tutorial Complex</figcaption></figure>
+<figure data-g="sport"><img loading="lazy" src="../img/thumb/s06.jpg" data-full="../img/full/s06.jpg" alt="Receiving a cricket award, PDPM IIITDM Jabalpur"><figcaption>Receiving a cricket award, PDPM IIITDM Jabalpur</figcaption></figure>
+<figure data-g="sport"><img loading="lazy" src="../img/thumb/s04.jpg" data-full="../img/full/s04.jpg" alt="Cricket award presentation"><figcaption>Cricket award presentation</figcaption></figure>
+<figure data-g="sport"><img loading="lazy" src="../img/thumb/s05.jpg" data-full="../img/full/s05.jpg" alt="Cricket award presentation"><figcaption>Cricket award presentation</figcaption></figure>
+<figure data-g="sport"><img loading="lazy" src="../img/thumb/s03.jpg" data-full="../img/full/s03.jpg" alt="With a sports trophy"><figcaption>With a sports trophy</figcaption></figure>
+<figure data-g="sport"><img loading="lazy" src="../img/thumb/s01.jpg" data-full="../img/full/s01.jpg" alt="With friends after a match"><figcaption>With friends after a match</figcaption></figure>
     </div>
   </div>
 </section>
@@ -404,7 +393,7 @@
   </div>
 </section>
 
-<footer><span>&copy; <span id="yr">2026</span> Rahul Kumar Choubey</span><span>Last updated December 2026</span></footer>
+<footer><span>&copy; <span id="yr">2026</span> Rahul Kumar Choubey</span><span><a href="../">Sci-fi design</a> &middot; Last updated December 2026</span></footer>
 
 <button id="toTop" aria-label="Back to top">&#8593;</button>
 <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -418,6 +407,5 @@
 
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
-<script type="module" src="js/printer.js?v=6"></script>
 </body>
 </html>
