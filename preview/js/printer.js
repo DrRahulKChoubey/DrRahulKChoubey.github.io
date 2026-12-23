@@ -5,7 +5,7 @@ import { OrbitControls } from './vendor/OrbitControls.js';
 
 const box = document.getElementById('forge');
 if (box) {
-  try { start(box); } catch (e) { console.warn('3D print bay off:', e); }
+  document.title += ' [3D loaded]'; try { start(box); document.title += ' [3D ok]'; } catch (e) { document.title += ' [3D err: ' + e.message + ']'; }
 }
 
 function start(box) {
