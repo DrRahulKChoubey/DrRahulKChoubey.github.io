@@ -132,3 +132,6 @@ html.reveal-on .reveal.in{animation:printin .9s steps(18,end) backwards}
 .vctl #pvLayer{min-width:150px;letter-spacing:.06em}
 .vctl .spd{display:flex;gap:6px}
 @media (max-width:560px){.vctl #pvLayer{order:3;min-width:0}.vctl input[type=range]{order:2;flex-basis:100%}}
+
+/* keep nav labels on one line */
+.links a{white-space:nowrap}
