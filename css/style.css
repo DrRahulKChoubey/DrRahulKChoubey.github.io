@@ -198,3 +198,8 @@ a.tool p{margin:6px 0 0;color:var(--soft);font-size:15px}
 a.tool h3::after{content:" \2197";font-size:.8em;color:var(--acc)}
 a.tool.hide{display:none}
 .note{color:var(--soft);font-size:13px;margin-top:14px}
+
+/* CV and documents */
+a.tool.doc h3::after{content:" \2193"}
+a.tool.doc[href^="#"] h3::after,a.tool.doc[href^="mailto"] h3::after{content:" \2192"}
+a.tool.doc[href^="http"] h3::after{content:" \2197"}
