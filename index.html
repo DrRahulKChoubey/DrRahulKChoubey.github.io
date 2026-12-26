@@ -11,8 +11,8 @@
 <link rel="icon" href="img/thumb/portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261225">
-<link rel="stylesheet" href="css/scifi.css?v=20261225">
+<link rel="stylesheet" href="css/style.css?v=20261226">
+<link rel="stylesheet" href="css/scifi.css?v=20261226">
 <meta name="theme-color" content="#04070c">
 <script>try{const t=localStorage.getItem('theme')||'dark';document.documentElement.dataset.theme=t}catch(e){}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rahul Kumar Choubey","honorificPrefix":"Dr.","jobTitle":"Postdoctoral Fellow","affiliation":{"@type":"Organization","name":"Indian Institute of Technology Kharagpur"},"alumniOf":["PDPM IIITDM Jabalpur","NITTTR Bhopal"],"sameAs":["https://scholar.google.com/citations?user=Tg9kmLoAAAAJ","https://orcid.org/0000-0003-2502-399X","https://www.linkedin.com/in/rahulkchoubey/"]}</script>
@@ -24,7 +24,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/thumb/portrait.jpg" alt="">R. K. Choubey</a>
+    <a class="brand" href="#top"><img class="gmark" src="img/ganesh.svg" alt="Shri Ganesh"><img src="img/thumb/portrait.jpg" alt="">R. K. Choubey</a>
     <div class="links" id="links">
       <a href="#about">About</a>
       <a href="#research">Research</a>
@@ -46,7 +46,7 @@
   <canvas id="sparks" aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
-      <img class="avatar" src="img/full/portrait.jpg" alt="Rahul Kumar Choubey">
+      <div class="herohead"><img class="avatar" src="img/full/portrait.jpg" alt="Rahul Kumar Choubey"><img class="ganesh" src="img/ganesh.svg" alt="Shri Ganesh emblem"></div>
       <h1 class="print">Dr. Rahul Kumar Choubey</h1>
       <div class="role">Postdoctoral Fellow, Department of Mechanical Engineering<br>Indian Institute of Technology Kharagpur</div>
       <div class="typed" id="typed" aria-live="polite"></div>
@@ -114,6 +114,15 @@
           <li><time>2023, 24</time><span>MP Young Scientist Fellowship, MPCST</span></li>
           <li><time>2022</time><span>Best Paper Award, RAMMTE 2022, DTU</span></li>
         </ul>
+      </div>
+    </div>
+
+    <div class="mentors reveal">
+      <span class="eyebrow">Mentors</span>
+      <div class="mgrid">
+        <div class="card mentor"><span class="type">PhD supervisor</span><h3>Prof. Prashant K. Jain</h3><p>Professor, Department of Mechanical Engineering, PDPM IIITDM Jabalpur</p></div>
+        <div class="card mentor"><span class="type">M.Tech supervisor</span><h3>Prof. Sharad K. Pradhan</h3><p>Professor, NITTTR Bhopal</p></div>
+        <div class="card mentor"><span class="type">Postdoc mentor</span><h3>Dr. Poonam Sundriyal</h3><p>Assistant Professor, Department of Mechanical Engineering, IIT Kharagpur</p></div>
       </div>
     </div>
   </div>
@@ -482,7 +491,7 @@
   </div>
 </section>
 
-<footer><span>&copy; <span id="yr">2026</span> Rahul Kumar Choubey</span><span><a href="classic/">Classic design</a> &middot; Last updated December 2026</span></footer>
+<footer><span><img class="fmark" src="img/ganesh.svg" alt="">&copy; <span id="yr">2026</span> Rahul Kumar Choubey</span><span><a href="classic/">Classic design</a> &middot; Last updated December 2026</span></footer>
 
 <button id="toTop" aria-label="Back to top">&#8593;</button>
 <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -494,8 +503,8 @@
 </div>
 <div class="toast" id="toast"></div>
 
-<script src="js/config.js?v=20261225"></script>
-<script src="js/main.js?v=20261225"></script>
+<script src="js/config.js?v=20261226"></script>
+<script src="js/main.js?v=20261226"></script>
 <script type="module" src="js/printer.js"></script>
 <script src="js/video.js"></script>
 </body>

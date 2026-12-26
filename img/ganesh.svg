@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="gt">
+  <title id="gt">Shri Ganesh</title>
+  <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc24a"/>
+      <stop offset="1" stop-color="#ff7a2f"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#gg)" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="60" r="56" stroke-width="2"/>
+    <circle cx="60" cy="60" r="50.5" stroke-width="1" stroke-dasharray="1 4.2"/>
+    <!-- crown -->
+    <path d="M45 41 L49 27 L55 33 L60 18 L65 33 L71 27 L75 41" stroke-width="2.4"/>
+    <path d="M44 41 Q60 36.5 76 41" stroke-width="2.4"/>
+    <path d="M48 35.5 Q60 32 72 35.5" stroke-width="1.4"/>
+    <circle cx="60" cy="14.5" r="2.4" fill="url(#gg)" stroke="none"/>
+    <!-- ears -->
+    <path d="M45 45 C31 37 17 49 20 63 C22 74 32 80 42 74" stroke-width="2.6"/>
+    <path d="M75 45 C89 37 103 49 100 63 C98 74 88 80 78 74" stroke-width="2.6"/>
+    <path d="M40 52 C31 50 26 57 28 64" stroke-width="1.3"/>
+    <path d="M80 52 C89 50 94 57 92 64" stroke-width="1.3"/>
+    <!-- head and cheeks -->
+    <path d="M45 44 C43 56 45 67 51 74" stroke-width="2.6"/>
+    <path d="M75 44 C77 56 75 67 69 74" stroke-width="2.6"/>
+    <!-- tilak -->
+    <path d="M54 46.5 Q60 44.5 66 46.5" stroke-width="1.6"/>
+    <path d="M60 47.5 L60 52" stroke-width="2"/>
+    <!-- eyes -->
+    <path d="M48.5 56 Q52 53 55.5 56 Q52 58 48.5 56 Z" stroke-width="1.6"/>
+    <path d="M64.5 56 Q68 53 71.5 56 Q68 58 64.5 56 Z" stroke-width="1.6"/>
+    <!-- trunk -->
+    <path d="M56 59 C55 72 51 82 54 91 C57 100 70 101 72 93 C73.5 87 67 84 64.5 89" stroke-width="2.8"/>
+    <path d="M64 59 C64.5 70 62.5 78 61.5 85" stroke-width="2.4"/>
+    <!-- tusks -->
+    <path d="M68 70 C72 73 74 77 73 81" stroke-width="2.2"/>
+    <path d="M52 70 C49.5 72 48.5 74 48.5 76" stroke-width="2.2"/>
+    <!-- modak -->
+    <path d="M86 83 C84 87 79 89 79 94 C79 98 83 100 86 100 C89 100 93 98 93 94 C93 89 88 87 86 83 Z" stroke-width="1.8"/>
+    <path d="M86 86 C85 90 85 95 86 99" stroke-width="1"/>
+    <path d="M86 86 C88 90 89 95 87.5 99" stroke-width="1"/>
+  </g>
+</svg>

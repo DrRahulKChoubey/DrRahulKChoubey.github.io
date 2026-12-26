@@ -203,3 +203,16 @@ a.tool.hide{display:none}
 a.tool.doc h3::after{content:" \2193"}
 a.tool.doc[href^="#"] h3::after,a.tool.doc[href^="mailto"] h3::after{content:" \2192"}
 a.tool.doc[href^="http"] h3::after{content:" \2197"}
+
+/* Ganesh emblem and mentors */
+.brand img.gmark{width:30px;height:30px;border:0;border-radius:0;object-fit:contain}
+.herohead{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.herohead .avatar{margin-bottom:0}
+.ganesh{width:96px;height:96px;filter:drop-shadow(0 0 12px rgba(255,150,60,.35))}
+.fmark{width:18px;height:18px;vertical-align:-4px;margin-right:8px}
+.mentors{margin-top:56px}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:10px}
+.mentor .type{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2,var(--acc));margin-bottom:6px}
+.mentor p{margin:6px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ganesh{width:72px;height:72px}.brand img.gmark{width:24px;height:24px}}
