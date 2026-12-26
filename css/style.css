@@ -221,4 +221,4 @@ a.tool.doc[href^="http"] h3::after{content:" \2197"}
 @media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
 
 /* centre the portrait on phones */
-@media(max-width:860px){.hero .avatar{display:block;margin-left:auto;margin-right:auto}}
+@media(max-width:860px){.hero .avatar{display:block;margin-left:auto;margin-right:auto}.hero h1,.hero .role,.hero .typed{text-align:center}}
