@@ -219,3 +219,6 @@ a.tool.doc[href^="http"] h3::after{content:" \2197"}
 .mentor .type{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2,var(--acc));margin-bottom:6px}
 .mentor p{margin:6px 0 0;color:var(--soft);font-size:15px}
 @media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* centre the portrait on phones */
+@media(max-width:860px){.hero .avatar{display:block;margin-left:auto;margin-right:auto}}
