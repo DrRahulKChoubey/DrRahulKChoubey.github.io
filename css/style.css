@@ -205,14 +205,17 @@ a.tool.doc[href^="#"] h3::after,a.tool.doc[href^="mailto"] h3::after{content:" \
 a.tool.doc[href^="http"] h3::after{content:" \2197"}
 
 /* Ganesh emblem and mentors */
-.brand img.gmark{width:30px;height:30px;border:0;border-radius:0;object-fit:contain}
-.herohead{display:flex;align-items:center;gap:18px;margin-bottom:18px}
-.herohead .avatar{margin-bottom:0}
-.ganesh{width:96px;height:96px;filter:drop-shadow(0 0 12px rgba(255,150,60,.35))}
+.invocation{position:relative;z-index:1;text-align:center;max-width:720px;margin:-12px auto clamp(22px,3.5vw,36px)}
+.welcome{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2,#3fe6ff);margin:0 0 12px;opacity:.9}
+.invocation .ganesh{width:104px;height:104px;display:block;margin:0 auto;filter:drop-shadow(0 0 18px rgba(255,170,70,.35))}
+.shloka{font-family:"Tiro Devanagari Sanskrit","Noto Serif Devanagari","Nirmala UI","Kohinoor Devanagari",serif;color:#f6c255;font-size:clamp(15px,2vw,19px);line-height:1.75;margin:12px 0 0;text-shadow:0 0 14px rgba(246,194,85,.25)}
+.shloka span{display:inline-block}
+.shloka::before,.shloka::after{content:"";display:block;width:min(240px,60%);height:1px;margin:0 auto;background:linear-gradient(90deg,transparent,rgba(246,194,85,.7),transparent)}
+.shloka::before{margin-bottom:8px}.shloka::after{margin-top:8px}
 .fmark{width:18px;height:18px;vertical-align:-4px;margin-right:8px}
+@media(max-width:560px){.invocation .ganesh{width:88px;height:88px}.shloka{font-size:14.5px;line-height:1.65}.welcome{font-size:11px;letter-spacing:.1em}}
 .mentors{margin-top:56px}
 .mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:10px}
 .mentor .type{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2,var(--acc));margin-bottom:6px}
 .mentor p{margin:6px 0 0;color:var(--soft);font-size:15px}
 @media(max-width:900px){.mgrid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.ganesh{width:72px;height:72px}.brand img.gmark{width:24px;height:24px}}
