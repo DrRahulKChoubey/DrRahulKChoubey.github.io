@@ -10,7 +10,9 @@
 
   var cs = getComputedStyle(h1);
   var ink = cs.color;
-  var glow = (getComputedStyle(document.documentElement).getPropertyValue('--acc2') || '').trim() || '#ffb27a';
+  var root = getComputedStyle(document.documentElement);
+  var hot = (root.getPropertyValue('--acc') || '').trim() || '#ff7a2f';   // particles in flight
+  var cool = (root.getPropertyValue('--acc2') || '').trim() || '#3fe6ff'; // a few settled dots
   var restored = false, cv = null, raf = 0;
 
   function restore(){
@@ -18,12 +20,16 @@
     cancelAnimationFrame(raf);
     h1.style.transition = 'color .6s ease';
     h1.style.color = '';
+    h1.style.textShadow = '';
     if (cv) { cv.style.transition = 'opacity .6s ease'; cv.style.opacity = '0'; var c = cv; setTimeout(function(){ if (c.parentNode) c.parentNode.removeChild(c); }, 650); }
     setTimeout(function(){ h1.style.transition = ''; }, 700);
   }
 
   // hide the text now so it does not flash before the particles arrive
   h1.style.color = 'transparent';
+  h1.style.textShadow = 'none';
+  // the CSS layer-reveal on the heading would clip the particles, so this effect replaces it
+  h1.style.animation = 'none'; h1.style.clipPath = 'none';
   setTimeout(restore, 9000); // safety net
 
   function whenReady(cb){
@@ -93,7 +99,7 @@
           if (k > 1) k = 1;
           var e = ease(k);
           x2.globalAlpha = k < 1 ? 0.85 : 1;
-          x2.fillStyle = k < 1 || p.warm ? glow : ink;
+          x2.fillStyle = k < 1 ? hot : (p.warm ? cool : ink);
           x2.fillRect(p.sx + (p.tx - p.sx) * e, p.sy + (p.ty - p.sy) * e, k < 1 ? dot * 0.75 : dot, k < 1 ? dot * 0.75 : dot);
         }
         x2.globalAlpha = 1;
