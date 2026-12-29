@@ -1,9 +1,11 @@
-// Particle name in the hero: dots fall in and settle row by row, bottom row first,
-// like a print building up, then the real heading text fades back in. Plays once per page load.
+// Particle text in the hero: dots fall in and settle row by row, bottom row first,
+// like a print building up, then the real text fades back in. Plays once per page load.
+// It runs on the welcome line at the top. Change TARGET to move it to another line.
 // To switch it off, delete the <script src="js/nametext.js"> line in index.html (and this file if you like).
 (function(){
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var h1 = document.querySelector('.hero h1');
+  var TARGET = '.hero .welcome';
+  var h1 = document.querySelector(TARGET);
   if (!h1 || !window.requestAnimationFrame) return;
   var probe = document.createElement('canvas');
   if (!probe.getContext || !document.createRange) return;
@@ -28,7 +30,7 @@
   // hide the text now so it does not flash before the particles arrive
   h1.style.color = 'transparent';
   h1.style.textShadow = 'none';
-  // the CSS layer-reveal on the heading would clip the particles, so this effect replaces it
+  // a CSS clip reveal on the element would clip the particles, so switch it off
   h1.style.animation = 'none'; h1.style.clipPath = 'none';
   setTimeout(restore, 9000); // safety net
 
@@ -45,23 +47,26 @@
       var hr = h1.getBoundingClientRect();
       var W = Math.round(h1.clientWidth), H0 = Math.round(h1.offsetHeight);
       if (!W || !H0) return restore();
-      var fs = parseFloat(cs.fontSize) || 48, EXT = Math.round(fs * 2.2), H = H0 + EXT;
+      var fs = parseFloat(cs.fontSize) || 48, EXT = Math.round(Math.max(44, fs * 2.2)), H = H0 + EXT;
       var font = cs.fontWeight + ' ' + fs + 'px ' + cs.fontFamily;
 
       // draw each word where the browser placed it, then sample the pixels
       var off = document.createElement('canvas'); off.width = W; off.height = H;
       var g = off.getContext('2d'); g.fillStyle = '#fff'; g.font = font; g.textBaseline = 'alphabetic';
       var node = h1.firstChild; if (!node || node.nodeType !== 3) return restore();
-      var text = node.textContent, re = /\S+/g, m, r = document.createRange();
-      while ((m = re.exec(text))) {
-        r.setStart(node, m.index); r.setEnd(node, m.index + m[0].length);
-        var rc = r.getBoundingClientRect();
-        var met = g.measureText(m[0]);
-        var asc = met.fontBoundingBoxAscent || fs * 0.92, desc = met.fontBoundingBoxDescent || fs * 0.25;
+      var text = node.textContent, r = document.createRange();
+      var tt = cs.textTransform, upper = tt === 'uppercase', lower = tt === 'lowercase';
+      var met = g.measureText('Hg');
+      var asc = met.fontBoundingBoxAscent || fs * 0.92, desc = met.fontBoundingBoxDescent || fs * 0.25;
+      for (var ci = 0; ci < text.length; ci++) {
+        var ch = text[ci]; if (/\s/.test(ch)) continue;
+        if (upper) ch = ch.toUpperCase(); else if (lower) ch = ch.toLowerCase();
+        r.setStart(node, ci); r.setEnd(node, ci + 1);
+        var rc = r.getBoundingClientRect(); if (!rc.width) continue;
         var base = rc.top - hr.top + (rc.height - (asc + desc)) / 2 + asc;
-        g.fillText(m[0], rc.left - hr.left, base + EXT);
+        g.fillText(ch, rc.left - hr.left, base + EXT);
       }
-      var step = Math.max(2, Math.round(fs / 24)), d = g.getImageData(0, 0, W, H).data, T = [];
+      var step = Math.max(1, Math.round(fs / 24)), d = g.getImageData(0, 0, W, H).data, T = [];
       for (var y = 0; y < H; y += step) for (var x = 0; x < W; x += step) if (d[(y * W + x) * 4 + 3] > 128) T.push(x, y);
       if (!T.length) return restore();
 
@@ -85,7 +90,7 @@
       var startW = innerWidth;
       addEventListener('resize', function(){ if (Math.abs(innerWidth - startW) > 40) restore(); });
 
-      var t0 = 0, dot = step * 0.9;
+      var t0 = 0, dot = Math.max(1.3, step * 0.9);
       var ease = function(k){ return 1 - Math.pow(1 - k, 3); };
       function frame(now){
         if (restored) return;
