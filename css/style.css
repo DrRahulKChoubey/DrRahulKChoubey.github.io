@@ -240,5 +240,6 @@ a.tool.doc[href^="http"] h3::after{content:" \2197"}
 @keyframes collabprint{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 .collab-sub{font:500 12.5px "JetBrains Mono",ui-monospace,monospace;color:var(--acc2,#3fe6ff);animation:collabtype 1.6s steps(48,end) 2.7s both}
 @keyframes collabtype{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.collab-sub .nw{white-space:nowrap}
 @media(max-width:860px){.collab{display:flex;width:fit-content;max-width:100%;margin-left:auto;margin-right:auto}}
 @media(prefers-reduced-motion:reduce){.collab::before,.collab-title,.collab-sub,.collab-dot{animation:none}}
